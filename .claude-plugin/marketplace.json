@@ -1,0 +1,13 @@
+{
+  "name": "claude-php-harness",
+  "owner": {
+    "name": "Robson"
+  },
+  "plugins": [
+    {
+      "name": "php-harness",
+      "source": "./plugins/php-harness",
+      "description": "Harness global para projetos PHP: lint/format/PHPStan automáticos respeitando a versão de PHP de cada projeto, skills e agente revisor."
+    }
+  ]
+}

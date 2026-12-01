@@ -1,0 +1,5 @@
+{
+  "name": "php-harness",
+  "version": "0.2.0",
+  "description": "Lint/format/PHPStan automáticos respeitando a versão de PHP de cada projeto, skills PHP e agente revisor."
+}
